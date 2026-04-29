@@ -1,0 +1,11 @@
+langchain
+langchain-community
+langchain-text-splitters
+chromadb
+sentence-transformers
+pypdf
+scikit-learn
+rank-bm25
+ollama
+pandas
+numpy
